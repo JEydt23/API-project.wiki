@@ -17,3 +17,10 @@
 * Reviews can be made for spots you do not own.
 * The reviews you create, can be deleted.
 * You are only allowed to review a spot one time.
+
+## Features to be added in the future
+
+* Update reviews
+* Create bookings for a spot
+* Advanced search filters
+* Google maps implementation
