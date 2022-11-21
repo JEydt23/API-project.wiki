@@ -24,13 +24,3 @@ Redux
 PostgresSQL
 
 Application is hosted on Heroku
-
-## Database Schema Design
-
-![AirBnB Schema Image](./Schema/airbnb_dbdiagram.png)
-
-## Future features to be implemented
-
-Bookings
-Advanced search options
-Google maps for spot locations
